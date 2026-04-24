@@ -1,0 +1,5 @@
+flask
+sentence-transformers
+faiss-cpu
+PyPDF2
+transformers==4.41.2
